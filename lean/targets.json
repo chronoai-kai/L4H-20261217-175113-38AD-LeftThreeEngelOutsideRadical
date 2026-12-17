@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-175113-38AD-LeftThreeEngelOutsideRadical",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f1cf826444b588afdd28b442e1b3f8cd35519400f31acdf709870108cde85256",
+      "source": {
+        "revision": "a2da9d78f9f7ce93b62d1d8cd0c7c15d33478024",
+        "path": "README.md",
+        "sha256": "cfcc606988452431d7ab74aa18074ce969a008e1e79ce14f32e8667e490d908e",
+        "authors": [
+          "A. Abdollahi"
+        ],
+        "locator": "ConjectureBench, kourovka-main-17-011, statement.text, lines 1 and 2 before the signature",
+        "prior_credit": "A. Abdollahi posed Problem 17.11 in the Kourovka Notebook. The catalog entry is from Bespoke Labs. Hadjievangelou and coauthors survey results on left 3-Engel elements."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does some group $G$ contain a left 3-Engel element $a$ outside its Hirsch–Plotkin radical?",
+          "title": "A left 3-Engel element outside the Hirsch–Plotkin radical",
+          "value": "Can the left 3-Engel identity hold while finitely many conjugates of the element generate a group that is not nilpotent?"
+        },
+        "zh": {
+          "statement": "是否存在群 $G$ 和左 3-Engel 元 $a$，使 $a$ 不属于 $G$ 的 Hirsch–Plotkin 根？",
+          "title": "Hirsch–Plotkin 根之外的左 3-Engel 元",
+          "value": "满足左 3-Engel 条件的元素，能否有有限多个共轭元生成一个非幂零群？"
+        }
+      }
+    }
+  }
 }
