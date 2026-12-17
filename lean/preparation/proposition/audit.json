@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "若大群有见证，非幂零的有限生成子群由有限多个共轭元支撑，取原元素和共轭所需元素生成的可数子群即可。",
+      "clause": "group",
+      "conclusion": "同一元素必须满足交换子等式和根之外的条件。",
+      "definitions": "乘法、逆元和单位元由同一个群结构提供。",
+      "dependencies": "有限个生成元的字集可数，所取子群可以搬到小类型。",
+      "hypotheses": "不限制群的阶、生成元数目或扭元的存在性。",
+      "nonvacuity": "平凡群可作量化对象，但其中的元素不能避开根。",
+      "quantifiers": "先选择一个群及其运算，再在该群内取一个固定元素。",
+      "scope_and_credit": "题本第十七期第十一问没有给群预设有限阶、奇阶或其他限制。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零次返回首元，若第二元为单位元则一次起恒为单位元。",
+      "clause": "word",
+      "conclusion": "从任意输入开始，按相同次元迭代三次正是题目使用的交换子。",
+      "definitions": "从首个输入出发，每步按前项的逆、次元的逆、前项和次元的顺序相乘。",
+      "dependencies": "递归调用只取前一个自然数指标，乘法顺序与综述首页一致。",
+      "hypotheses": "运算只用群公理，没有默认两个输入可以交换。",
+      "nonvacuity": "在非交换群可选不交换的输入使第一次结果非平凡。",
+      "quantifiers": "递归对每个自然数指标及群中两个输入给出群元素。",
+      "scope_and_credit": "采用原题的左三次条件及所引群论综述首页的交换子定义。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若首位输入为单位元，则三次迭代的结果仍是单位元。",
+      "clause": "direction",
+      "conclusion": "对所有输入，三次迭代后得到单位元，未允许次数依赖输入而变化。",
+      "definitions": "任意输入在首位，被检验的元素在后面三个位置重复。",
+      "dependencies": "递归以首个变量为初值，每一步和相同的第二个变量取交换子。",
+      "hypotheses": "没有附加对共轭元组的强恩格尔条件，也没有设定元素的阶。",
+      "nonvacuity": "任意中心元素都使第一次交换子消失，说明该条件本身有实例。",
+      "quantifiers": "先选定群中元素，再让初始输入遍历全群的每个元素。",
+      "scope_and_credit": "题本第十七期第十一问用左三次条件，区别于上一问的右四次条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集生成平凡子群，单元素生成循环群，两者都幂零。",
+      "clause": "radical",
+      "conclusion": "必须对所有有限子集成立才得到整个正规闭包的局部幂零性。",
+      "definitions": "有限子集所生成的子群幂零正是局部幂零的定义。",
+      "dependencies": "子群生成操作在给定群中进行，幂零谓词作用于生成子群。",
+      "hypotheses": "幂零类可以随有限子集改变，没有要求统一的上界。",
+      "nonvacuity": "非幂零的有限生成群取其生成集即可使局部判据失败。",
+      "quantifiers": "对正规闭包内部的每一个有限子集分别检验生成子群。",
+      "scope_and_credit": "综述第四页用最大局部幂零正规子群刻画所问的根。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "仅仅正规闭包整体不幂零还不能断定元素在根外。",
+      "clause": "outside",
+      "conclusion": "反向若正规闭包局部幂零，因其正规性便包含于根，元素也在根内。",
+      "definitions": "单元素正规闭包是包含该元素的最小正规子群。",
+      "dependencies": "每个闭包元素只需有限个共轭元及其逆，有限见证可以合并这些生成元。",
+      "hypotheses": "元素若在根内，则其正规闭包包含于根，局部幂零性对子群遗传。",
+      "nonvacuity": "中心元的正规闭包是循环群，所以不能提供所求见证。",
+      "quantifiers": "否定全体有限子集的检验，等价于存在一个生成非幂零子群的有限集。",
+      "scope_and_credit": "原问题要求不属于根，否定施加于整个局部性质，方向一致。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "168c7fdb864490dfd47e41b8e0adb90538b1bfdba1babfc9117d5d856e02b387",
+  "repository": "lean4human/L4H-20261217-175113-38AD-LeftThreeEngelOutsideRadical",
+  "reviewer_operation": "site-review-gO16duUFI-WRX0MjPGWI90FXy4Lpd4cjV-45aGXXDPU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "单一存在性命题由群与元素的选取、三次交换子运算和方向、局部幂零的定义、正规闭包不满足该性质五部分组成。正规闭包是包含此元素的最小正规子群，其局部幂零性与该元素属于最大局部幂零正规子群等价。",
+  "source_digest": "cfcc606988452431d7ab74aa18074ce969a008e1e79ce14f32e8667e490d908e",
+  "target_id": "proposition"
+}
